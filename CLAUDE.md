@@ -6,3 +6,6 @@ Use the spelling below, and read the misheard forms as the name when the context
 | Name | Often misheard as | Notes |
 |---|---|---|
 | KOOMPI | Koompi, Kompi, Coompi, Compi, Kumpi | Always all capitals in prose. Lowercase only in URLs, paths and package names. |
+| Selendra | Selandra, Salendra, Celendra, Solendra, Cylindra | The blockchain network. |
+| Riverbase | River base, River bass, Reverbase | One word, capital R only. |
+| Baray | Barai, Barry, Bray, Beray | The payment gateway. It is also the Khmer word for a reservoir, so check the context. |
