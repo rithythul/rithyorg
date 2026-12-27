@@ -1,0 +1,8 @@
+# Names and spelling
+
+Messages are often dictated, so names can arrive misheard.
+Use the spelling below, and read the misheard forms as the name when the context fits.
+
+| Name | Often misheard as | Notes |
+|---|---|---|
+| KOOMPI | Koompi, Kompi, Coompi, Compi, Kumpi | Always all capitals in prose. Lowercase only in URLs, paths and package names. |
